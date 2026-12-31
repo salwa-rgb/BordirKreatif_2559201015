@@ -1,0 +1,482 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* =====================================================
+   EXCLUSIVE WHITE
+   Ivory + Champagne + Espresso
+   ===================================================== */
+
+:root {
+    --cokelat: #ffffff;
+    --tua: #352b26;
+    --aksen: #352b26;
+    --krem: #faf8f5;
+    --tan: #d6c2a8;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+    background: var(--krem);
+    color: #49413b;
+}
+
+h1, h2, h3 {
+    color: var(--tua);
+}
+
+/* =====================================================
+   HEADER & NAVIGASI
+   ===================================================== */
+
+header {
+    background: var(--cokelat);
+    border-bottom: 1px solid #e9e1d8;
+    box-shadow: 0 3px 15px rgba(53, 43, 38, 0.04);
+}
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 20px;
+}
+
+.logo {
+    color: var(--tua);
+    font-size: 30px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav a {
+    display: block;
+    padding: 10px 18px;
+    border-radius: 30px;
+    color: var(--tua);
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+nav a:hover,
+nav a.active {
+    background: var(--tua);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* =====================================================
+   ISI HALAMAN DATA
+   ===================================================== */
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 24px 20px;
+}
+
+main h1 {
+    font-size: 38px;
+    margin: 0 0 24px;
+}
+
+form.entry,
+.tabel {
+    padding: 32px;
+    border-radius: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 24px rgba(53, 43, 38, 0.07);
+    border: 1px solid #e9e1d8;
+}
+
+/* Formulir */
+
+form.entry {
+    background: #ffffff;
+    color: #49413b;
+}
+
+form.entry h2 {
+    color: var(--tua);
+    margin-top: 0;
+}
+
+label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: 600;
+    color: var(--tua);
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 18px;
+    font: inherit;
+    color: #49413b;
+    background: #fdfcfb;
+    border: 1px solid #ddd2c5;
+    border-radius: 12px;
+    transition: 0.25s ease;
+}
+
+input[readonly] {
+    background: #f1e9df;
+    opacity: 0.9;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #d6c2a8;
+    box-shadow: 0 0 0 3px rgba(214, 194, 168, 0.25);
+}
+
+/* Tombol */
+
+button,
+.btn {
+    display: inline-block;
+    padding: 9px 22px;
+    border: 1px solid transparent;
+    border-radius: 30px;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    background: var(--tua);
+    color: #ffffff;
+    transition: 0.25s ease;
+}
+
+button:hover,
+.btn:hover {
+    background: #514239;
+    color: #ffffff;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(53, 43, 38, 0.12);
+}
+
+form.entry button {
+    margin-top: 24px;
+    padding: 13px 32px;
+}
+
+.hapus {
+    background: #a8433b;
+    color: #ffffff;
+}
+
+.hapus:hover {
+    background: #87352f;
+}
+
+/* =====================================================
+   TABEL
+   ===================================================== */
+
+.tabel {
+    background: #ffffff;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #f1e9df;
+    color: var(--tua);
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #e9e1d8;
+}
+
+tr:nth-child(even) td {
+    background: #fcfaf8;
+}
+
+tbody tr:hover td {
+    background: #f3ece3;
+}
+
+/* =====================================================
+   NOTIFIKASI
+   ===================================================== */
+
+.alert {
+    padding: 14px 18px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+.error {
+    background: #f6e3df;
+    color: #87352f;
+    border: 1px solid #efd0cb;
+}
+
+.success {
+    background: #e8f1e5;
+    color: #365d36;
+    border: 1px solid #d1e5ce;
+}
+
+/* =====================================================
+   BERANDA
+   ===================================================== */
+
+body:has(#rumah) .header-container {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 20px 6%;
+}
+
+#rumah,
+#tentang,
+#foto {
+    padding: 70px 6%;
+}
+
+#rumah {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    background:
+        radial-gradient(
+            ellipse at 90% 20%,
+            rgba(214, 194, 168, 0.20),
+            transparent 45%
+        ),
+        var(--krem);
+}
+
+.hero-container,
+.about-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    width: 100%;
+}
+
+.hero-text {
+    max-width: 62%;
+}
+
+.hero-text h1 {
+    font-size: 52px;
+    margin: 0;
+    color: var(--tua);
+}
+
+.hero-text h2 {
+    font-size: 22px;
+    font-weight: 400;
+    color: #81776e;
+}
+
+.hero-image img,
+.about-image img {
+    width: 100%;
+    max-width: 420px;
+    border: 5px solid #ffffff;
+    border-radius: 32px;
+    display: block;
+    box-shadow: 0 10px 30px rgba(53, 43, 38, 0.08);
+    transition: 0.3s ease;
+}
+
+.hero-image img:hover,
+.about-image img:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 36px rgba(53, 43, 38, 0.13);
+}
+
+/* Tombol beranda */
+
+.btn-hero {
+    display: inline-block;
+    margin: 20px 10px 0 0;
+    padding: 16px 32px;
+    border-radius: 40px;
+    background: var(--tua);
+    color: #ffffff;
+    border: 1px solid var(--tua);
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.btn-hero:hover {
+    background: #ffffff;
+    color: var(--tua);
+    border-color: var(--tan);
+}
+
+/* =====================================================
+   TENTANG
+   ===================================================== */
+
+#tentang {
+    background: #ffffff;
+}
+
+.about-image {
+    flex: 0 0 350px;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+}
+
+/* =====================================================
+   GALERI FOTO
+   ===================================================== */
+
+#foto {
+    background: var(--krem);
+}
+
+.foto-header {
+    text-align: center;
+}
+
+.foto-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+    list-style: none;
+    padding: 0;
+}
+
+.foto-card {
+    margin: 0;
+    background: #ffffff;
+    border: 1px solid #e9e1d8;
+    border-radius: 20px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 12px;
+    box-shadow: 0 5px 18px rgba(53, 43, 38, 0.04);
+    transition: 0.3s ease;
+}
+
+.foto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(53, 43, 38, 0.10);
+}
+
+.foto-wrapper img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--tua);
+    color: #ffffff;
+}
+
+footer a {
+    color: var(--tan);
+    margin: 0 6px;
+}
+
+footer a:hover {
+    color: #ffffff;
+}
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 800px) {
+    .hero-container,
+    .about-container {
+        flex-direction: column;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    form.entry,
+    .tabel {
+        padding: 20px;
+    }
+
+    body:has(#rumah) .header-container {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .about-image {
+        flex: 0 1 auto;
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+    nav ul {
+        gap: 4px;
+    }
+
+    nav a {
+        padding: 8px 11px;
+        font-size: 12px;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .foto-grid {
+        grid-template-columns: 1fr;
+    }
+
+    th,
+    td {
+        padding: 11px 10px;
+    }
+}
